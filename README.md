@@ -1,2 +1,1 @@
-# -
-철학 공부용 앱만들기 
+# codex-playground
